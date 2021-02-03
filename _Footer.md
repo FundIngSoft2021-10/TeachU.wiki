@@ -1,1 +1,24 @@
-**Integrantes**
+## **Integrantes**
+
+####  Daniel Traslaviña
+<img src=https://i.imgur.com/e0oVGlB.jpg width=250 height=250>
+
+
+
+####  Esteban Rincón
+<img src=https://i.imgur.com/TcE6tJy.png width=250 height=250>
+
+
+
+####  Miguel Ávila
+<img src=https://i.imgur.com/HmnNt1d.jpg width=290 height=250>
+
+
+
+####  Andrés Torres
+<img src=https://i.imgur.com/i2mlqiO.jpg width=250 height=300>
+
+
+
+####  Juan Andrés Martinez
+<img src=https://i.imgur.com/YNWWMnY.png width=250 height=300>
