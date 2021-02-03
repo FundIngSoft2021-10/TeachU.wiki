@@ -23,7 +23,7 @@ Lenguajes de programación : java, C++, C,python
 <img src=https://i.imgur.com/i2mlqiO.jpg width=250 height=300>
 
 Estudiante de ingeniería de sistemas, 22 años.
-Experiencia en Java, c++ y Python.
+Experiencia en Java, C++, C y Python.
 
 ####  Juan Andrés Martinez
 <img src=https://i.imgur.com/YNWWMnY.png width=250 height=300>
