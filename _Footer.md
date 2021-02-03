@@ -10,6 +10,8 @@ Estudiante de ingeniería de sistemas
 ####  Esteban Rincón
 <img src=https://i.imgur.com/TcE6tJy.png width=250 height=250>
 
+Estudiante de ingeniería de sistemas 
+
 
 
 
