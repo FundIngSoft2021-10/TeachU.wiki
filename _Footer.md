@@ -27,3 +27,7 @@ Experiencia en Java, C++, C y Python.
 
 ####  Juan Andrés Martinez
 <img src=https://i.imgur.com/YNWWMnY.png width=250 height=300>
+
+
+
+####  Jimmy Castro
