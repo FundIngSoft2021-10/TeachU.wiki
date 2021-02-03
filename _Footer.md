@@ -31,3 +31,4 @@ Experiencia en Java, C++, C y Python.
 
 
 ####  Jimmy Castro
+<img src=https://imgur.com/295d824b-fb97-49be-b155-0a361c0bd331 width=250 height=300>
