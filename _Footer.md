@@ -3,7 +3,7 @@
 ####  Daniel Traslaviña
 <img src=https://i.imgur.com/e0oVGlB.jpg width=250 height=250>
 
-Estudiante de ingeniería de sistemas
+Estudiante de ingeniería de sistemas, Experiencia en lenguajes como C++, Java y Python
 
 
 
