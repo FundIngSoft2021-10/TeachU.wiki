@@ -24,6 +24,7 @@ Estudiante de ingeniería de sistemas
 <img src=https://i.imgur.com/i2mlqiO.jpg width=250 height=300>
 
 Estudiante de ingeniería de sistemas, 22 años.
+
 Experiencia en Java, c++ y Python.
 
 ####  Juan Andrés Martinez
