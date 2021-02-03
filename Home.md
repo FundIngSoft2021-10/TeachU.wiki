@@ -1,2 +1,2 @@
 ### **TEAM GODZILLA**
-![](https://imgur.com/XnMHWu5)
+![](https://i.imgur.com/XnMHWu5.png)
