@@ -12,8 +12,7 @@ Estudiante de ingeniería de sistemas. Experiencia en lenguajes como C++, Java y
 
 Estudiante de ingeniería de sistemas 
 
-
-
+Lenguajes de programación : java, C++, C,python
 
 ####  Miguel Ávila
 <img src=https://i.imgur.com/HmnNt1d.jpg width=290 height=250>
