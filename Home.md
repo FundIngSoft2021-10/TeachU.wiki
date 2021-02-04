@@ -26,7 +26,7 @@ Lenguajes de programación : java, C++, C,python
 
 Estudiante de ingeniería de sistemas, 19 años. 
 
-Tengo experiencia en lenguajes como C++, Java y SQL
+Experiencia en lenguajes como C++, Java y SQL
 
 ####  Andrés Torres
 <img src=https://i.imgur.com/i2mlqiO.jpg width=250 height=300>
