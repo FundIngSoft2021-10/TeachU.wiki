@@ -8,7 +8,7 @@
 ####  Daniel Traslaviña
 <img src=https://i.imgur.com/e0oVGlB.jpg width=250 height=250>
 
-Estudiante de ingeniería de sistemas de 20 años. 
+Estudiante de ingeniería de sistemas, tengo 20 años. 
 
 Tengo experiencia en lenguajes como C++, Java, Python, C y SQL
 
