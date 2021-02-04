@@ -17,7 +17,7 @@ Tengo experiencia en lenguajes como C++, Java, Python, C y SQL
 ####  Esteban Rincón
 <img src=https://i.imgur.com/TcE6tJy.png width=250 height=250>
 
-Estudiante de ingeniería de sistemas 
+Estudiante de ingeniería de sistemas,20 años
 
 Lenguajes de programación : java, C++, C,python
 
