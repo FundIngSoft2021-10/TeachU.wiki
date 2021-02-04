@@ -24,7 +24,7 @@ Lenguajes de programación : java, C++, C,python
 ####  Miguel Ávila
 <img src=https://i.imgur.com/HmnNt1d.jpg width=325 height=270>
 
-Estudiante de ingeniería de sistemas, tengo 19 años. 
+Estudiante de ingeniería de sistemas, 19 años. 
 
 Tengo experiencia en lenguajes como C++, Java y SQL
 
