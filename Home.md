@@ -22,7 +22,7 @@ Estudiante de ingeniería de sistemas
 Lenguajes de programación : java, C++, C,python
 
 ####  Miguel Ávila
-<img src=https://i.imgur.com/HmnNt1d.jpg width=280 height=250>
+<img src=https://i.imgur.com/HmnNt1d.jpg width=325 height=270>
 
 
 
