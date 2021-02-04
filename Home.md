@@ -36,7 +36,10 @@ Experiencia en Java, C++, C y Python.
 ####  Juan Andrés Martinez
 <img src=https://i.imgur.com/YNWWMnY.png width=250 height=300>
 
+Estudiante de ingeniería de sistemas, 19 años.
 
+Experiencia en Java, C++, SQL, Assembler y python.
+En la carrera e desarrollado proyectos como librería virtual, un sistema elecciones en java y SQL. También he creado todo el backend de el juego risk. 
 
 ####  Jimmy Castro
 <img src=https://i.imgur.com/qeLU6jM.png width=250 height=250>
