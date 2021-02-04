@@ -2,6 +2,7 @@
 ![](https://i.imgur.com/XnMHWu5.png)
 
 ## **TeachU**
+<img src=https://i.imgur.com/huUAMaH.png width=250 height=250>
 
 ## **Integrantes**
 
