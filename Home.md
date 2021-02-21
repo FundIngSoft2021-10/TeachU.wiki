@@ -46,3 +46,9 @@ En la carrera e desarrollado proyectos como librería virtual, un sistema elecci
 
 ####  Jimmy Castro
 <img src=https://i.imgur.com/qeLU6jM.png width=250 height=250>
+
+Estudiante de Ingenieria de Sistemas, 21 años
+
+Experiancia en leguajes de programacion C#, C++, Java, Phyton y SQL + Principiante en lenguaje Flutter(Dart) para moviles
+Proyectos personales: Sistema de facturacion y gestion de una drogueria
+Proyectos academicos: Sistema de gestion de viajes de taxi
